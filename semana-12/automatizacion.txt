@@ -1,0 +1,15 @@
+evento : 
+cuando un ciudadano crea una peticion en la plataforma
+
+mensaje: 
+
+"sea registrado una nueva peticion correctamente .ya esta  disponible para recibir apoyo
+
+informacion que no debe enviarse: 
+
+no se debe enviar cedula
+telefono
+direccion 
+correos eletronicos
+contraseñas 
+ni otros datos presonales de los ciudadanos

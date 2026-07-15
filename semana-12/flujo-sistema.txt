@@ -1,0 +1,5 @@
+el sistema registra y cuida  automaticamente cada apoyo  recibido
+2. el ciudadano ingresa al sistema y crea una nueva peticion 
+3. el sistema guarda la peticion en una base de datos
+4. otro ciudadano pueden buscar la peticion y darle apoyo
+5. cuando la eticion alcanza la calidad de apoyo requeridad , el sistema genera un documento en pdf con toda la informacion

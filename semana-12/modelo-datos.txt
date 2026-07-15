@@ -1,0 +1,36 @@
+entidad : causa 
+-id 
+-titulo
+-descripcion
+-fecha
+
+entidad : apoyo 
+-id
+-causa_id
+-nombre
+-fecha
+
+explicacion 
+causa: almacena la informacion de cada peticion creada por un ciudadadno ,como el titulo , la descricipcion y la fecha de creada
+apoyo: almacena la informacion de las  personas que apoyan una cauasa el campo causa_id relaciona cada apoyo con la causa correspondiente
+
+
+
+
+
+entidad : causa
+-id
+-titulo
+-descricipcion
+-fecha
+
+sirve para guardar la informacion de cada peticion creada por un ciudadano del barrio
+
+
+entidad :apoyo
+-id
+-causa_id
+-nombre_ciudadano
+-fecha
+
+sirve para guardar los datos de las personas que apoyan  una peticion . el campo causa_id indica que causa pertece cada apoyo
